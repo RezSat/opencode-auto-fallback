@@ -1,0 +1,33 @@
+{
+  "name": "opencode-auto-fallback",
+  "version": "1.0.0",
+  "description": "Automatically switch OpenCode sessions to a verified free model when the current model hits a quota, rate limit, auth failure, or outage.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "fallback",
+    "model-switching",
+    "free-models"
+  ],
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.3.2"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^5.9.0"
+  }
+}
